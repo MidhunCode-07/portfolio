@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vykuntam Midhun Naidu — BTech student, developer, and AI enthusiast specializing in Python, C, DBMS, and innovative applications.">
+    <meta name="keywords" content="Midhun Naidu, Portfolio, Developer, BTech, Python, AI, Web Developer, Resume">
+    <meta name="author" content="Vykuntam Midhun Naidu">
+    <title>Midhun Naidu | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>MN<span class="logo-bracket">/&gt;</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#resume" class="nav-link nav-cta">Resume</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting" data-animate="fade-up">
+                    <span class="greeting-line"></span>
+                    <span>Hello, I'm</span>
+                </div>
+                <h1 class="hero-name" data-animate="fade-up" data-delay="100">
+                    Vykuntam<br><span class="name-highlight">Midhun Naidu</span>
+                </h1>
+                <div class="hero-titles" data-animate="fade-up" data-delay="200">
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description" data-animate="fade-up" data-delay="300">
+                    Passionate BTech student crafting innovative solutions with code, AI tools, and creative problem-solving.
+                </p>
+                <div class="hero-actions" data-animate="fade-up" data-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-animate="fade-up" data-delay="500">
+                    <div class="stat">
+                        <span class="stat-number" data-count="4">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Skills</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">8.06</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring ring-2"></div>
+                    <div class="hero-image">
+                        <img src="profile.png" alt="Midhun Naidu" id="profileImg">
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <span>🐍</span> Python
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <span>🤖</span> AI Tools
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <span>💻</span> Developer
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Get to Know Me</span>
+                <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-animate="fade-right">
+                    <p class="about-intro">
+                        I'm a <strong>BTech Computer Science student</strong> at Lendi Institute of Engineering and Technology, Vizianagaram, passionate about building technology that makes a real impact.
+                    </p>
+                    <p>
+                        With a strong foundation in <strong>C Programming</strong>, <strong>Data Structures</strong>, <strong>DBMS</strong>, and <strong>Python</strong>, I love turning complex problems into elegant solutions. I'm particularly skilled at leveraging <strong>AI tools</strong> to boost productivity and innovation.
+                    </p>
+                    <p>
+                        Currently, I'm working on multiple exciting projects — from AI-powered video editing to temple management systems — always pushing boundaries and learning new technologies.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="about-info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Vizianagaram, AP, India</span>
+                            </div>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-icon">🎓</span>
+                            <div>
+                                <span class="info-label">Degree</span>
+                                <span class="info-value">BTech (CSE)</span>
+                            </div>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-icon">📊</span>
+                            <div>
+                                <span class="info-label">CGPA</span>
+                                <span class="info-value">8.06 / 10</span>
+                            </div>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <span class="info-label">Email</span>
+                                <span class="info-value">midhunprabhas71@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual" data-animate="fade-left">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="code-filename">about_me.py</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code><span class="code-keyword">class</span> <span class="code-class">Developer</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(<span class="code-param">self</span>):
+        <span class="code-param">self</span>.name = <span class="code-string">"Midhun Naidu"</span>
+        <span class="code-param">self</span>.role = <span class="code-string">"BTech Student"</span>
+        <span class="code-param">self</span>.skills = [
+            <span class="code-string">"C"</span>, <span class="code-string">"Python"</span>,
+            <span class="code-string">"DSA"</span>, <span class="code-string">"DBMS"</span>,
+            <span class="code-string">"AI Tools"</span>
+        ]
+        <span class="code-param">self</span>.cgpa = <span class="code-number">8.06</span>
+
+    <span class="code-keyword">def</span> <span class="code-func">passion</span>(<span class="code-param">self</span>):
+        <span class="code-keyword">return</span> <span class="code-string">"Building the future"</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-animate="fade-up" data-delay="0">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">⚙️</div>
+                    </div>
+                    <h3>C Programming</h3>
+                    <p>Strong foundation in procedural programming, memory management, pointers, and system-level concepts.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="100">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">🧮</div>
+                    </div>
+                    <h3>Data Structures</h3>
+                    <p>Proficient in arrays, linked lists, trees, graphs, stacks, queues, and algorithmic problem-solving.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="80"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="200">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">🗄️</div>
+                    </div>
+                    <h3>DBMS</h3>
+                    <p>Database design, SQL queries, normalization, ER models, and relational database management systems.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="78"></div>
+                    </div>
+                    <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="300">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">🐍</div>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Versatile scripting, automation, web development, data processing, and rapid prototyping.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="82"></div>
+                    </div>
+                    <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="400">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">🤖</div>
+                    </div>
+                    <h3>AI Tools</h3>
+                    <p>Expertise in leveraging AI-powered tools for development, content creation, and workflow optimization.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="500">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">🌐</div>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript — building responsive, modern, and interactive web experiences.</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="75"></div>
+                    </div>
+                    <span class="skill-percent">75%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card project-featured" data-animate="fade-up" data-delay="0">
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">🎬</div>
+                        <div class="project-status">
+                            <span class="status-dot pulse"></span> In Progress
+                        </div>
+                    </div>
+                    <h3 class="project-title">Video Editing & AI Avatars App</h3>
+                    <p class="project-desc">
+                        An innovative application combining video editing capabilities with AI-generated avatars. Features intelligent scene detection, automated editing suggestions, and realistic AI avatar creation for personalized content.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI/ML</span>
+                        <span class="tech-tag">Video Processing</span>
+                        <span class="tech-tag">Deep Learning</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-label">🚀 Currently Building</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">🛕</div>
+                        <div class="project-status">
+                            <span class="status-dot pulse"></span> In Progress
+                        </div>
+                    </div>
+                    <h3 class="project-title">Temple Flow Application</h3>
+                    <p class="project-desc">
+                        A smart crowd management and devotee flow optimization system for temples. Tracks real-time visitor count, manages queues, and provides estimated wait times for a seamless pilgrimage experience.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Database</span>
+                        <span class="tech-tag">UI/UX</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-label">🚀 Currently Building</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">🔍</div>
+                        <div class="project-status">
+                            <span class="status-dot completed"></span> Demo
+                        </div>
+                    </div>
+                    <h3 class="project-title">Fake Review Detector</h3>
+                    <p class="project-desc">
+                        A demo website that uses intelligent algorithms to analyze and detect fake reviews on online product listings. Helps consumers make informed purchasing decisions by flagging suspicious reviews.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML/CSS/JS</span>
+                        <span class="tech-tag">NLP</span>
+                        <span class="tech-tag">AI Tools</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-label">✅ Demo Designed</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-animate="fade-up" data-delay="300">
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">📋</div>
+                        <div class="project-status">
+                            <span class="status-dot completed"></span> Completed
+                        </div>
+                    </div>
+                    <h3 class="project-title">Attendance Management System</h3>
+                    <p class="project-desc">
+                        A comprehensive system to track and manage student attendance records. Features include automated report generation, analytics dashboard, and notification system for low attendance alerts.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">DBMS</span>
+                        <span class="tech-tag">Automation</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-label">✅ Completed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Education & <span class="text-gradient">Academics</span></h2>
+            </div>
+            <div class="timeline" data-animate="fade-up">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge">2024 — 2028</div>
+                        <h3>Bachelor of Technology (BTech)</h3>
+                        <h4>Computer Science & Engineering</h4>
+                        <p class="timeline-institution">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            Lendi Institute of Engineering and Technology
+                        </p>
+                        <p class="timeline-location">📍 Vizianagaram, Andhra Pradesh</p>
+                        <div class="cgpa-display">
+                            <div class="cgpa-circle">
+                                <svg viewBox="0 0 120 120">
+                                    <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+                                    <circle cx="60" cy="60" r="54" fill="none" stroke="url(#cgpaGradient)" stroke-width="8" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="66" class="cgpa-progress"/>
+                                    <defs>
+                                        <linearGradient id="cgpaGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#6366f1"/>
+                                            <stop offset="100%" stop-color="#a855f7"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="cgpa-value">
+                                    <span class="cgpa-num">8.06</span>
+                                    <span class="cgpa-label">CGPA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Download Section -->
+    <section class="section resume-section" id="resume">
+        <div class="container">
+            <div class="resume-card" data-animate="fade-up">
+                <div class="resume-content">
+                    <div class="resume-icon">📄</div>
+                    <h2>Download My <span class="text-gradient">Resume</span></h2>
+                    <p>Get a detailed PDF version of my resume with complete information about my skills, projects, and academic journey.</p>
+                    <button class="btn btn-primary btn-lg" id="downloadResumeBtn" onclick="generateResumePDF()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span>Download Resume PDF</span>
+                    </button>
+                </div>
+                <div class="resume-preview">
+                    <div class="mini-resume">
+                        <div class="mini-header"></div>
+                        <div class="mini-line w80"></div>
+                        <div class="mini-line w60"></div>
+                        <div class="mini-line w90"></div>
+                        <div class="mini-divider"></div>
+                        <div class="mini-line w70"></div>
+                        <div class="mini-line w85"></div>
+                        <div class="mini-line w50"></div>
+                        <div class="mini-divider"></div>
+                        <div class="mini-line w75"></div>
+                        <div class="mini-line w65"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Say Hello</span>
+                <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-animate="fade-right">
+                    <p class="contact-intro">
+                        I'm always open to new opportunities, collaborations, and conversations. Feel free to reach out!
+                    </p>
+                    <div class="contact-cards">
+                        <a href="mailto:midhunprabhas71@gmail.com" class="contact-card" id="emailCard">
+                            <div class="contact-card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Email</span>
+                                <span class="contact-card-value">midhunprabhas71@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+916303783708" class="contact-card" id="phoneCard">
+                            <div class="contact-card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Phone</span>
+                                <span class="contact-card-value">+91 6303783708</span>
+                            </div>
+                        </a>
+                        <div class="contact-card" id="locationCard">
+                            <div class="contact-card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-card-label">Location</span>
+                                <span class="contact-card-value">Vizianagaram, AP, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-animate="fade-left">
+                    <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" id="formName" required placeholder=" ">
+                            <label for="formName">Your Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="formEmail" required placeholder=" ">
+                            <label for="formEmail">Your Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" rows="4" required placeholder=" "></textarea>
+                            <label for="formMessage">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" id="formSubmitBtn">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-bracket">&lt;</span>MN<span class="logo-bracket">/&gt;</span>
+                    <p>Designed & Built with ❤️ by Midhun Naidu</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vykuntam Midhun Naidu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
